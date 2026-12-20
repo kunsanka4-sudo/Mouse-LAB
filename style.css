@@ -1,0 +1,423 @@
+/* BASE */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #0b0f14;
+    color: #e9edf2;
+    font-family: Arial, "Noto Sans JP", sans-serif;
+    line-height: 1.6;
+}
+
+a {
+    color: inherit;
+}
+
+/* HEADER */
+
+.header {
+    height: 76px;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #202832;
+    background: #0b0f14;
+}
+
+.logo {
+    color: #f2f5f8;
+    font-size: 23px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #20d8f2;
+}
+
+.nav {
+    display: flex;
+    gap: 32px;
+}
+
+.nav a {
+    color: #9ba6b3;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.nav a:hover {
+    color: #20d8f2;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 520px;
+    padding: 125px 8% 110px;
+    background:
+        radial-gradient(ellipse at 75% 45%, #142b3b 0%, transparent 48%),
+        #0b0f14;
+}
+
+.eyebrow {
+    color: #20d8f2;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.hero h1 {
+    margin-top: 24px;
+    font-size: clamp(42px, 7vw, 76px);
+    line-height: 1.08;
+    letter-spacing: -2px;
+}
+
+.hero h1 span {
+    color: #20d8f2;
+}
+
+.hero-description {
+    margin-top: 25px;
+    color: #9ba6b3;
+    font-size: 14px;
+    line-height: 2;
+}
+
+.hero-link {
+    display: inline-flex;
+    gap: 24px;
+    align-items: center;
+    margin-top: 35px;
+    color: #e9edf2;
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.hero-link span {
+    color: #20d8f2;
+}
+
+.hero-link:hover {
+    color: #20d8f2;
+}
+
+/* SECTIONS */
+
+.section {
+    padding: 100px 8%;
+}
+
+.section-heading {
+    margin-bottom: 38px;
+}
+
+.section-heading h2,
+.comparison h2 {
+    margin-top: 12px;
+    font-size: 32px;
+    letter-spacing: -0.5px;
+}
+
+.section-heading > p:last-child,
+.comparison > p:last-child {
+    margin-top: 8px;
+    color: #8d99a8;
+    font-size: 13px;
+}
+
+/* PRODUCT GRID */
+
+.review-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.review-card {
+    overflow: hidden;
+    background: #111720;
+    border: 1px solid #222e3a;
+    border-radius: 9px;
+    transition: border-color 0.25s, transform 0.25s;
+}
+
+.review-card:hover {
+    border-color: #3b7180;
+    transform: translateY(-3px);
+}
+
+/* PRODUCT IMAGE */
+
+.product-image {
+    height: 250px;
+    padding: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #151e28;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+/* PRODUCT INFO */
+
+.product-info {
+    padding: 23px 24px 0;
+}
+
+.category {
+    color: #20d8f2;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.product-info h3 {
+    margin-top: 9px;
+    color: #f1f4f7;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.product-description {
+    min-height: 44px;
+    margin-top: 10px;
+    color: #9ba6b3;
+    font-size: 13px;
+}
+
+/* ELOSHAPES LINK */
+
+.eloshapes-link {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 24px;
+    padding: 15px 0 18px;
+    border-top: 1px solid #26313d;
+    color: #8997a8;
+    font-size: 12px;
+    letter-spacing: 0.5px;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.eloshapes-link span {
+    color: #20d8f2;
+    font-size: 15px;
+    transition: transform 0.2s;
+}
+
+.eloshapes-link:hover {
+    color: #ffffff;
+}
+
+.eloshapes-link:hover span {
+    transform: translate(3px, -3px);
+}
+
+/* COMPARISON */
+
+.comparison {
+    background: #101720;
+    border-top: 1px solid #202c38;
+    border-bottom: 1px solid #202c38;
+}
+
+/* FOOTER */
+
+.footer {
+    padding: 55px 8%;
+    text-align: center;
+}
+
+.footer > p {
+    margin-top: 10px;
+    color: #758291;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+}
+
+.footer .copyright {
+    margin-top: 28px;
+    color: #56616e;
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+
+    .header {
+        height: auto;
+        padding: 20px 6%;
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .nav {
+        width: 100%;
+        gap: 18px;
+        flex-wrap: wrap;
+    }
+
+    .nav a {
+        font-size: 10px;
+    }
+
+    .hero {
+        min-height: 440px;
+        padding: 95px 6%;
+    }
+
+    .section {
+        padding: 75px 6%;
+    }
+
+    .review-list {
+        grid-template-columns: 1fr;
+    }
+
+    .product-image {
+        height: 230px;
+    }
+
+    .section-heading h2,
+    .comparison h2 {
+        font-size: 27px;
+    }
+}
+
+/* XM2w Review Page */
+
+.review-detail {
+  max-width: 900px;
+  margin: 80px auto;
+  padding: 0 25px;
+}
+
+.review-detail h1 {
+  font-size: 38px;
+  line-height: 1.4;
+  margin: 15px 0 20px;
+}
+
+.review-intro {
+  color: #aab4c0;
+  font-size: 16px;
+  line-height: 1.9;
+  margin-bottom: 35px;
+}
+
+.review-image {
+  background: #151d27;
+  border-radius: 16px;
+  padding: 30px;
+  margin-bottom: 50px;
+  text-align: center;
+}
+
+.review-image img {
+  width: 100%;
+  max-height: 380px;
+  object-fit: contain;
+}
+
+.review-detail h2 {
+  font-size: 25px;
+  border-left: 4px solid #20d8f2;
+  padding-left: 15px;
+  margin: 55px 0 25px;
+}
+
+.review-detail h3 {
+  font-size: 19px;
+  margin: 35px 0 12px;
+  color: #20d8f2;
+}
+
+.review-detail p,
+.review-detail li {
+  color: #c1cbd5;
+  line-height: 2;
+}
+
+.review-detail ul {
+  padding-left: 25px;
+}
+
+.back-link {
+  margin-top: 60px;
+}
+
+.back-link a {
+  color: #20d8f2;
+  text-decoration: none;
+}
+
+@media (max-width: 600px) {
+  .review-detail {
+    margin: 45px auto;
+  }
+
+  .review-detail h1 {
+    font-size: 27px;
+  }
+}
+.review-link {
+  display: inline-block;
+  margin-top: 18px;
+  color: #20d8f2;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.review-link:hover {
+  color: #ffffff;
+  transform: translateX(4px);
+}/* Overall Rating */
+
+.overall-rating {
+  display: flex;
+  align-items: baseline;
+  gap: 5px;
+  margin: 25px 0;
+}
+
+.rating-score {
+  font-size: 48px;
+  font-weight: 800;
+  color: #20d8f2;
+}
+
+.rating-outof {
+  font-size: 20px;
+  color: #8b9aaa;
+}
+
+.overall-rating p {
+  margin-left: 15px;
+  color: #aab4c0;
+  font-size: 14px;
+}
